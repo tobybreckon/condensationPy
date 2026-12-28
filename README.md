@@ -26,7 +26,7 @@ http://www.anuncommonlab.com/articles/how-kalman-filters-work/
 _live_\__tracking.py_ runs with a webcam connected or from a command line supplied video
 file of a format OpenCV supports on your system (otherwise edit the script to provide your own image source).
 
-Tested with [OpenCV](http://www.opencv.org) 3.x / 4.x and Python 3.x.
+Tested with [OpenCV](http://www.opencv.org) 4.x / 5.x and Python 3.x.
 
 ---
 
