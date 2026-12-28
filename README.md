@@ -2,6 +2,8 @@
 
 Condensation Tracking algorithm in Python - a version based on the original OpenCV code
 
+![Python - PEP8](https://github.com/tobybreckon/condensationPy/workflows/Python%20-%20PEP8/badge.svg)
+
 ### Background
 
 Forked from https://github.com/cesarorosco/condensationPy for use in teaching within the undergraduate Computer Science programme
